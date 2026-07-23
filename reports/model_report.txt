@@ -1,0 +1,31 @@
+============================================================
+   DIABETES PREDICTION MODEL — PERFORMANCE REPORT
+============================================================
+
+MODEL COMPARISON TABLE:
+------------------------------------------------------------
+                       Accuracy  Precision  Recall  F1-Score  ROC-AUC
+Model                                                                
+XGBoost (Tuned)          0.9978     1.0000  0.9943    0.9971   1.0000
+Random Forest (Tuned)    0.9978     1.0000  0.9943    0.9971   0.9999
+Random Forest            0.9651     0.9202  0.9943    0.9558   0.9992
+KNN                      0.9586     0.9101  0.9885    0.9477   0.9967
+XGBoost                  0.9891     0.9774  0.9943    0.9858   0.9954
+SVM                      0.8671     0.7703  0.9253    0.8407   0.9446
+Decision Tree            0.7625     0.6190  0.9713    0.7562   0.8894
+Logistic Regression      0.7102     0.6041  0.6839    0.6415   0.8343
+
+BEST MODEL: XGBoost (Tuned)
+  Accuracy  : 0.9978
+  Precision : 1.0000
+  Recall    : 0.9943
+  F1-Score  : 0.9971
+  ROC-AUC   : 1.0000
+
+============================================================
+METRIC EXPLANATIONS:
+  Accuracy  = Overall correct predictions
+  Precision = Of predicted diabetic, how many actually are
+  Recall    = Of actual diabetic cases, how many we caught
+  F1-Score  = Harmonic mean of Precision and Recall
+  ROC-AUC   = Model's ability to distinguish classes (0.5=random, 1.0=perfect)
